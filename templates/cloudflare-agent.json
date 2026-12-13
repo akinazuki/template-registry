@@ -1,5 +1,5 @@
 {
   "repository": "https://github.com/akinazuki/photon-cloudflare-agent",
-  "tag": "v0.1.0",
-  "commit": "398edc603e37cae3e10a122fe11d8e13975d69be"
+  "tag": "v0.1.0-fix1",
+  "commit": "57bfcfd894570ac6a06d5f29fd86fd60328bd935"
 }
